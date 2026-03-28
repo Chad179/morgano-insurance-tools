@@ -1,0 +1,22 @@
+{
+  "name": "morgano-insurance-tools",
+  "version": "1.0.0",
+  "description": "Insurance calculators for Greenville SC - The Morgano Agency",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.0"
+  },
+  "keywords": [
+    "insurance",
+    "calculator",
+    "greenville",
+    "south-carolina",
+    "auto-insurance",
+    "renters-insurance",
+    "business-insurance"
+  ],
+  "license": "MIT"
+}
